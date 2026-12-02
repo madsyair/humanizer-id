@@ -1,5 +1,9 @@
 # Changelog
 
+## Belum dirilis
+
+- Deskripsi pemicu: dipakai setelah isi beres; kata pemicu 'rapikan tulisan' diserahkan ke eyd; pembagian tugas dengan eyd dinyatakan (urutan eyd → humanizer-id → eyd).
+
 ## 1.0.0 (2026-09-12)
 
 Rilis awal: penggabungan stop-slop (Hardik Pandya) dan humanizer v2.9.1 dalam bahasa Indonesia.

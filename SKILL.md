@@ -1,6 +1,6 @@
 ---
 name: humanizer-id
-description: Menghilangkan tanda-tanda tulisan buatan AI dari teks berbahasa Indonesia tanpa mengarang fakta. Gabungan dari skill stop-slop (Hardik Pandya) dan humanizer (berbasis Wikipedia "Signs of AI writing"), disesuaikan dengan pola khas keluaran AI berbahasa Indonesia. Gunakan setiap kali menulis, menyunting, atau meninjau teks bahasa Indonesia (artikel, esai, laporan, naskah ilmiah, surel, materi ajar, dokumentasi, unggahan media sosial) supaya terbaca seperti tulisan manusia. Aktifkan juga ketika pengguna bilang "terasa seperti AI", "kaku", "terlalu ChatGPT", "humanisasi", "buat lebih natural", "rapikan tulisan", "hilangkan slop", "lebih manusiawi", atau menempelkan teks untuk disunting, meskipun tidak menyebut nama skill ini.
+description: "Menghilangkan tanda-tanda tulisan buatan AI dari teks berbahasa Indonesia tanpa mengarang fakta. Gabungan dari skill stop-slop (Hardik Pandya) dan humanizer (berbasis Wikipedia 'Signs of AI writing'), disesuaikan dengan pola khas keluaran AI berbahasa Indonesia. Gunakan setelah isi naskah beres, pada artikel, esai, laporan, naskah ilmiah, surel, materi ajar, atau unggahan, dan bila pengguna berkata 'terasa seperti AI', 'kaku', 'terlalu ChatGPT', 'humanisasi', 'buat lebih natural', 'lebih manusiawi', 'hilangkan slop'. Tidak memeriksa ejaan dan kaidah: itu tugas eyd (urutan: eyd → humanizer-id → eyd)."
 license: MIT
 metadata:
   version: "1.0.0"

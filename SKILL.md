@@ -37,7 +37,7 @@ Saat suara diperlukan: variasikan struktur kalimat, hindari kenetralan tanpa dar
 
 ## Catatan untuk ragam ilmiah Indonesia
 
-Pasif *di-* dalam naskah ilmiah ("data dikumpulkan melalui survei", "model diestimasi dengan MCMC") wajar bila pelaku jelas dari konteks dan fokus memang pada objek. Yang harus disunting adalah pasif yang mengaburkan siapa yang bertindak ("telah dilakukan evaluasi", "keputusan akan diambil"). Kosakata teknis bukan tanda AI. Kata penghubung antarkalimat (namun, oleh karena itu, selanjutnya) wajar dalam ragam ilmiah; yang ditandai adalah penghubung otomatis tanpa hubungan logis nyata. Untuk kaidah ejaan dan kalimat efektif, gabungkan dengan skill `eyd`.
+Pasif *di-* dalam naskah ilmiah ("data dikumpulkan melalui survei", "model diestimasi dengan MCMC") wajar bila pelaku jelas dari konteks dan fokus memang pada objek. Yang harus disunting adalah pasif yang mengaburkan siapa yang bertindak ("telah dilakukan evaluasi", "keputusan akan diambil"). Kosakata teknis bukan tanda AI. Yang perlu disunting adalah **terjemahan harfiah yang diulang di semua kalimat**: satu kata Indonesia dipasang untuk satu kata Inggris tanpa melihat maknanya ("resep" untuk setiap *recipe*, "kekuatan" untuk *power* dalam pengujian hipotesis). Pilih padanan menurut makna di kalimat itu (*mekanisme pembangkit*, *prosedur*, *kuasa uji*), dan ganti per kalimat, bukan sekaligus. Kata penghubung antarkalimat (namun, oleh karena itu, selanjutnya) wajar dalam ragam ilmiah; yang ditandai adalah penghubung otomatis tanpa hubungan logis nyata. Untuk kaidah ejaan dan kalimat efektif, gabungkan dengan skill `eyd`.
 
 ## Peta pola
 

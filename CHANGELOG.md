@@ -2,6 +2,7 @@
 
 ## Belum dirilis
 
+- Ragam ilmiah: terjemahan harfiah yang diulang tanpa melihat makna kalimat ditandai untuk disunting; padanan dipilih per kalimat.
 - Deskripsi pemicu: dipakai setelah isi beres; kata pemicu 'rapikan tulisan' diserahkan ke eyd; pembagian tugas dengan eyd dinyatakan (urutan eyd → humanizer-id → eyd).
 
 ## 1.0.0 (2026-09-12)
